@@ -12,14 +12,18 @@ Project Structure
 trapnest/
 
 ├── __init__.py        # Package initialization
+
 ├── __main__.py        # Main entry point to run the honeypot
+
 ├── config_loader.py   # Loads and validates configuration settings
+
 ├── funcs.py           # Core honeypot handlers and helper functions
+
 ├── .gitignore         # Ignores virtual environment and local files
+
 └── README.md          # Project documentation
 
 Getting Started
-
 Prerequisites
 • Python 3.8 or higher
 Installation
